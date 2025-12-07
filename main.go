@@ -158,10 +158,8 @@ func main() {
 	input := strings.Join(lines, "\n") + "\n"
 
 	height := len(lines)
-	width := 0
-	if height > 0 {
-		width = len(lines[0])
-	}
+	width := len(lines[0])
+
 
 	for _, line := range lines {
 		if len(line) != width {
